@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Send a Report – Lukhasa Secondary</title>
+  <link rel="stylesheet" href="report.css">
+</head>
+<body>
+  <header>
+    <h1>Send a Report to Lukhasa Secondary</h1>
+    <p>Use this form to share feedback, concerns, or suggestions</p>
+    <a href="index.html" class="btn">← Back to Home</a>
+  </header>
+
+  <section id="report-form">
+    <form>
+      <label for="name">Your Full Name:</label>
+      <input type="text" id="name" required>
+
+      <label for="role">You are a:</label>
+      <select id="role">
+        <option>Parent</option>
+        <option>Student</option>
+        <option>Community Member</option>
+        <option>Other</option>
+      </select>
+
+      <label for="subject">Subject of Report:</label>
+      <input type="text" id="subject" required>
+
+      <label for="message">Your Message:</label>
+      <textarea id="message" rows="6" required></textarea>
+
+      <button type="submit">Send Report</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; Lukhasa Secondary School</p>
+  </footer>
+</body>
+</html>

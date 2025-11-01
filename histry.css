@@ -1,0 +1,201 @@
+/* General Page Styling */
+body {
+  background-color: #f0f8ff;
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #003366;
+}
+
+/* Header Button */
+header {
+  background-color: #e6f2ff;
+  padding: 15px;
+  text-align: left;
+}
+
+.btn {
+  background-color: #3399ff;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #2673cc;
+}
+
+/* Section Styling */
+main section {
+  max-width: 800px;
+  margin: 30px auto;
+  background-color: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+/* Headings */
+h2, h3 {
+  color: #0066cc;
+  margin-bottom: 15px;
+}
+
+/* Paragraphs */
+p {
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+/* Gallery Styling */
+.academic-gallery,
+.sports-gallery {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.academic-gallery figure,
+.sports-gallery figure {
+  background-color: #e6f2ff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+.academic-gallery img,
+.sports-gallery img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+figcaption {
+  margin-top: 10px;
+  font-style: italic;
+  color: #333;
+  text-align: center;
+}
+
+/* Responsive Layout */
+@media (min-width: 768px) {
+  .academic-gallery,
+  .sports-gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}/* General Page Styling */
+body {
+  background-color: #f0f8ff;
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #003366;
+}
+
+/* Header Button */
+header {
+  background-color: #e6f2ff;
+  padding: 15px;
+  text-align: left;
+}
+
+.btn {
+  background-color: #3399ff;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #2673cc;
+}
+
+/* Section Styling */
+main section {
+  max-width: 800px;
+  margin: 30px auto;
+  background-color: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+/* Headings */
+h2, h3 {
+  color: #0066cc;
+  margin-bottom: 15px;
+}
+
+/* Paragraphs */
+p {
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+/* Gallery Styling */
+.academic-gallery,
+.sports-gallery {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.academic-gallery figure,
+.sports-gallery figure {
+  background-color: #e6f2ff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+.academic-gallery img,
+.sports-gallery img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+figcaption {
+  margin-top: 10px;
+  font-style: italic;
+  color: #333;
+  text-align: center;
+}
+
+/* Responsive Layout */
+@media (min-width: 768px) {
+  .academic-gallery,
+  .sports-gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+/* Apply background image to the whole page */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-image: url('back.jpg'); /* or 'images/background.jpg' */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: #003366;
+}
+
+/* Optional: Add a soft overlay for readability */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(240, 248, 255, 0.85); /* light blue overlay */
+  z-index: -1;
+}

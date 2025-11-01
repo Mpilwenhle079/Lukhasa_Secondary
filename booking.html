@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>booking — Lukhasa Secondary School</title>
+  <link rel="stylesheet" href="booking.css">
+</head>
+<body>
+     <a href="index.html"><button> Back Home</button></a>
+<section class="booking-container">
+  <h2> Book a Meeting</h2>
+  <form class="booking-form">
+    <label for="staff">Choose Staff Member:</label>
+    <select id="staff" required>
+      <option value="">-- Select --</option>
+      <option>Principal</option>
+      <option>Deputy Principal</option>
+      <option>Grade Head</option>
+      <option>Subject Teacher</option>
+      <option>Admin Officer</option>
+    </select>
+
+    <label for="date">Preferred Date:</label>
+    <input type="date" id="date" required>
+
+    <label for="time">Time Slot:</label>
+    <select id="time" required>
+      <option value="">-- Select --</option>
+      <option>09:00 – 10:00</option>
+      <option>10:30 – 11:30</option>
+      <option>12:00 – 13:00</option>
+    </select>
+
+    <label for="name">Parent Name:</label>
+    <input type="text" id="name" placeholder="Full name" required>
+
+    <label for="reason">Reason for Meeting:</label>
+    <textarea id="reason" rows="4" placeholder="Brief description..." required></textarea>
+
+    <label for="contact">Contact Info:</label>
+    <input type="email" id="contact" placeholder="Email or phone" required>
+
+    <label>Preferred Mode:</label>
+    <div class="mode-options">
+      <label><input type="radio" name="mode" value="in-person" required> In-person</label>
+      <label><input type="radio" name="mode" value="virtual"> Virtual</label>
+    </div>
+
+    <button type="submit">Book Appointment</button>
+  </form>
+</section>
+</body>
+</html>
